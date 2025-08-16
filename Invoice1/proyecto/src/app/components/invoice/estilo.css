@@ -1,0 +1,68 @@
+/* Contenedor principal de la factura */
+.factura {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+}
+
+/* Encabezado */
+.factura .card-header {
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+/* Cajas de información */
+.info-box {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background-color: #f9f9f9;
+}
+
+/* Listas */
+.list-group-item {
+    font-size: 1.1rem;
+}
+
+/* Tabla */
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table th {
+    background-color: #f1f1f1;
+    text-align: left;
+    padding: 0.75rem;
+    font-weight: bold;
+}
+
+.table td {
+    padding: 0.75rem;
+    border-top: 1px solid #ddd;
+}
+
+.table tr:hover {
+    background-color: #fafafa;
+}
+
+/* Totales */
+.totales {
+    text-align: right;
+    margin-top: 2rem;
+}
+
+.totales p, 
+.totales h4 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.totales h4 {
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Sombra general */
+.shadow-lg {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
